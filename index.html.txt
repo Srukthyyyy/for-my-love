@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Mahh 💛</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Pacifico&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="hearts"></div>
+
+<section class="welcome">
+
+<div class="card">
+
+<h1>Hey Mahh... 💛</h1>
+
+<p class="subtitle">
+I made something special just for you...
+</p>
+
+<button id="openBtn">
+Open Your Birthday Surprise 🎁
+</button>
+
+</div>
+
+</section>
+
+<section id="birthdayPage" class="hidden">
+
+<h1 class="birthday">
+Happy Birthday Arun Kumar 🎂💛
+</h1>
+
+<p class="message">
+
+Mahh... 💛<br><br>
+
+Happy Birthday to the person who means so much to me.
+
+We've had our share of misunderstandings, silly fights and beautiful moments.
+
+But no matter what happened,
+we always found our way back to each other.
+
+Thank you for staying.
+Thank you for loving me.
+
+I hope today brings you endless happiness,
+peace and lots of smiles.
+
+Always remember...
+
+<strong>I love you more than words can explain.</strong>
+
+<br><br>
+
+Happy Birthday once again Mahh... 🌻
+
+</p>
+
+<div class="signature">
+
+With all my love 💛<br>
+
+<b>Your Wifeyyy 💋</b>
+
+</div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

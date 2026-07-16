@@ -1,0 +1,75 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#ffe082,#ffd54f,#ffecb3);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    overflow:hidden;
+}
+
+.card{
+    width:90%;
+    max-width:600px;
+    background:white;
+    border-radius:20px;
+    padding:30px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+    animation:fadeIn 2s;
+}
+
+h1{
+    color:#d81b60;
+    font-size:38px;
+    margin-bottom:15px;
+}
+
+h2{
+    color:#ff9800;
+    margin-bottom:20px;
+}
+
+p{
+    color:#555;
+    font-size:18px;
+    line-height:1.8;
+}
+
+.signature{
+    margin-top:30px;
+    font-size:22px;
+    color:#d81b60;
+    font-weight:bold;
+}
+
+.heart{
+    position:fixed;
+    color:red;
+    font-size:22px;
+    animation:float 6s linear infinite;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(100vh);
+        opacity:0;
+    }
+    20
